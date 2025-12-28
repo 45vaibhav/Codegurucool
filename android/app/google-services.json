@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575867393452",
+    "project_id": "code-gurucool",
+    "storage_bucket": "code-gurucool.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575867393452:android:a80df320bc1625e69dd609",
+        "android_client_info": {
+          "package_name": "com.example.codegurucool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqkjBgDEet_xwlK_JGojD1rU8AqBAnH5k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
